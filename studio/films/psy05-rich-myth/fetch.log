@@ -1,0 +1,41 @@
+P01: P01_Gratianus_Decretum_Magister_Rolandus_Glossae_in_.jpg  [Public domain]  Gratianus (11..?-1160?). Auteur du texte
+Rolandus 
+Traceback (most recent call last):
+  File "/home/user/DemoRepo/studio/films/psy05-rich-myth/fetch.py", line 35, in <module>
+    runpy.run_path(FETCH, run_name='__main__')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/moh4696/cinematic-skill/skills/cinematic-film/scripts/fetch_commons.py", line 173, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/moh4696/cinematic-skill/skills/cinematic-film/scripts/fetch_commons.py", line 169, in main
+    {"search": cmd_search, "category": cmd_category, "get": cmd_get, "credits": cmd_credits}[a.cmd](a)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/user/moh4696/cinematic-skill/skills/cinematic-film/scripts/fetch_commons.py", line 109, in cmd_get
+    pages = (api(action="query", titles=title, **IIPROP).get("query") or {}).get("pages", [])
+             ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/moh4696/cinematic-skill/skills/cinematic-film/scripts/fetch_commons.py", line 42, in api
+    with urllib.request.urlopen(req, timeout=40) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/user/DemoRepo/studio/films/psy05-rich-myth/fetch.py", line 22, in patched
+    return orig(req, *a, **k)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 495, in open
+    response = meth(req, response)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/local/lib/python3.13/urllib/request.py", line 466, in _call_chain
+    result = func(*args)
+  File "/usr/local/lib/python3.13/urllib/request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 429: Too Many Requests
+P01: P01_Gratianus_Decretum_Magister_Rolandus_Glossae_in_.jpg  [Public domain]  Gratianus (11..?-1160?). Auteur du texte
+Rolandus 

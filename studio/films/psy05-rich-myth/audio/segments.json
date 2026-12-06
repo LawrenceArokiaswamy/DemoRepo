@@ -1,0 +1,130 @@
+{
+ "segments": [
+  {
+   "id": 1,
+   "scene": "T01_cold_open",
+   "caption": "Why do so many people think Jews are rich?",
+   "vo": "Why do so many people think Jews are rich?",
+   "gap_after": 0.5
+  },
+  {
+   "id": 2,
+   "scene": "T01_cold_open",
+   "caption": "The answer starts with one church rule, from 1179.",
+   "vo": "The answer starts with one church rule, from eleven seventy-nine.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 3,
+   "scene": "T02_one_door",
+   "caption": "Church law banned Christians from lending money at interest.",
+   "vo": "Church law banned Christians from lending money at interest.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 4,
+   "scene": "T02_one_door",
+   "caption": "But kings and merchants still needed loans.",
+   "vo": "But kings and merchants still needed loans.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 5,
+   "scene": "T02_one_door",
+   "caption": "In much of Europe, Jews were shut out of craft guilds, and often from owning land.",
+   "vo": "In much of Europe, Jews were shut out of craft guilds, and often from owning land.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 6,
+   "scene": "T02_one_door",
+   "caption": "Lending was one of the few trades left open to them.",
+   "vo": "Lending was one of the few trades left open to them.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 7,
+   "scene": "T02_one_door",
+   "caption": "And religious law expected fathers to teach their sons to read, so literacy was unusually common.",
+   "vo": "And religious law expected fathers to teach their sons to read, so literacy was unusually common.",
+   "gap_after": 0.4
+  },
+  {
+   "id": 8,
+   "scene": "T03_expelled",
+   "caption": "Rulers taxed these lenders heavily, then expelled them when it suited them.",
+   "vo": "Rulers taxed these lenders heavily, then expelled them when it suited them.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 9,
+   "scene": "T03_expelled",
+   "caption": "England in 1290. Spain in 1492.",
+   "vo": "England in twelve ninety. Spain in fourteen ninety-two.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 10,
+   "scene": "T03_expelled",
+   "caption": "By 1600, the stereotype was on stage, as Shakespeare's moneylender, Shylock.",
+   "vo": "By sixteen hundred, the stereotype was on stage, as Shakespeare's moneylender, Shylock.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 11,
+   "scene": "T04_reality",
+   "caption": "But most Jews were never rich.",
+   "vo": "But most Jews were never rich.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 12,
+   "scene": "T04_reality",
+   "caption": "Around 1900, millions lived in poverty in the Russian Empire's Pale of Settlement.",
+   "vo": "Around nineteen hundred, millions lived in poverty in the Russian Empire's Pale of Settlement.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 13,
+   "scene": "T04_reality",
+   "caption": "Others crowded into New York tenements.",
+   "vo": "Others crowded into New York tenements.",
+   "gap_after": 0.5
+  },
+  {
+   "id": 14,
+   "scene": "T05_weapon",
+   "caption": "In 1903, a forged pamphlet claimed Jews secretly controlled the world's money.",
+   "vo": "In nineteen oh three, a forged pamphlet claimed Jews secretly controlled the world's money.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 15,
+   "scene": "T05_weapon",
+   "caption": "The Nazis used that lie to justify genocide.",
+   "vo": "The Nazis used that lie to justify genocide.",
+   "gap_after": 0.7
+  },
+  {
+   "id": 16,
+   "scene": "T05_weapon",
+   "caption": "And today, Israel has one of the highest poverty rates in the developed world.",
+   "vo": "And today, Israel has one of the highest poverty rates in the developed world.",
+   "gap_after": 0.6
+  },
+  {
+   "id": 17,
+   "scene": "T06_close",
+   "caption": "So the real story isn't hidden money.",
+   "vo": "So the real story isn't hidden money.",
+   "gap_after": 0.45
+  },
+  {
+   "id": 18,
+   "scene": "T06_close",
+   "caption": "It's what happens when people are shut out of every door but one.",
+   "vo": "It's what happens when people are shut out of every door but one.",
+   "gap_after": 1.0
+  }
+ ]
+}

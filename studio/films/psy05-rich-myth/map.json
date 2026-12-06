@@ -1,0 +1,14 @@
+{
+ "maps": [{
+  "name": "europe",
+  "source": "/home/user/tools/geodata/node_modules/world-atlas/countries-50m.json",
+  "object": "countries",
+  "projection": {"type": "equirect", "lon0": 6, "lat0": 47},
+  "keep": ["United Kingdom", "Ireland", "France", "Spain", "Portugal", "Belgium", "Netherlands", "Luxembourg", "Germany", "Switzerland",
+           "Austria", "Italy", "Denmark", "Poland", "Czechia", "Slovakia", "Hungary", "Slovenia", "Croatia", "Bosnia and Herz.",
+           "Serbia", "Montenegro", "Albania", "Macedonia", "Kosovo", "Greece", "Bulgaria", "Romania", "Lithuania", "Latvia",
+           "Belarus", "Ukraine", "Moldova", "Morocco", "Algeria", "Tunisia"],
+  "frame": [-11, 34, 26, 58],
+  "places": {"London": [51.51, -0.13], "Toledo": [39.86, -4.03]}
+ }]
+}

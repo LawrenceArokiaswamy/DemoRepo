@@ -1,0 +1,170 @@
+{
+  "total_duration": 78.177,
+  "lead_in": 0.9,
+  "tail_out": 3.0,
+  "tempo": 1.1362,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_cold_open",
+      "caption": "Why do so many people think Jews are rich?",
+      "vo": "Why do so many people think Jews are rich?",
+      "start": 0.9,
+      "end": 3.156,
+      "duration": 2.256
+    },
+    {
+      "id": 2,
+      "scene": "T01_cold_open",
+      "caption": "The answer starts with one church rule, from 1179.",
+      "vo": "The answer starts with one church rule, from eleven seventy-nine.",
+      "start": 3.656,
+      "end": 7.276,
+      "duration": 3.62
+    },
+    {
+      "id": 3,
+      "scene": "T02_one_door",
+      "caption": "Church law banned Christians from lending money at interest.",
+      "vo": "Church law banned Christians from lending money at interest.",
+      "start": 7.876,
+      "end": 11.17,
+      "duration": 3.294
+    },
+    {
+      "id": 4,
+      "scene": "T02_one_door",
+      "caption": "But kings and merchants still needed loans.",
+      "vo": "But kings and merchants still needed loans.",
+      "start": 11.62,
+      "end": 14.167,
+      "duration": 2.548
+    },
+    {
+      "id": 5,
+      "scene": "T02_one_door",
+      "caption": "In much of Europe, Jews were shut out of craft guilds, and often from owning land.",
+      "vo": "In much of Europe, Jews were shut out of craft guilds, and often from owning land.",
+      "start": 14.617,
+      "end": 18.989,
+      "duration": 4.371
+    },
+    {
+      "id": 6,
+      "scene": "T02_one_door",
+      "caption": "Lending was one of the few trades left open to them.",
+      "vo": "Lending was one of the few trades left open to them.",
+      "start": 19.439,
+      "end": 22.595,
+      "duration": 3.156
+    },
+    {
+      "id": 7,
+      "scene": "T02_one_door",
+      "caption": "And religious law expected fathers to teach their sons to read, so literacy was unusually common.",
+      "vo": "And religious law expected fathers to teach their sons to read, so literacy was unusually common.",
+      "start": 23.045,
+      "end": 29.115,
+      "duration": 6.07
+    },
+    {
+      "id": 8,
+      "scene": "T03_expelled",
+      "caption": "Rulers taxed these lenders heavily, then expelled them when it suited them.",
+      "vo": "Rulers taxed these lenders heavily, then expelled them when it suited them.",
+      "start": 29.515,
+      "end": 33.567,
+      "duration": 4.052
+    },
+    {
+      "id": 9,
+      "scene": "T03_expelled",
+      "caption": "England in 1290. Spain in 1492.",
+      "vo": "England in twelve ninety. Spain in fourteen ninety-two.",
+      "start": 34.017,
+      "end": 37.711,
+      "duration": 3.694
+    },
+    {
+      "id": 10,
+      "scene": "T03_expelled",
+      "caption": "By 1600, the stereotype was on stage, as Shakespeare's moneylender, Shylock.",
+      "vo": "By sixteen hundred, the stereotype was on stage, as Shakespeare's moneylender, Shylock.",
+      "start": 38.161,
+      "end": 43.285,
+      "duration": 5.124
+    },
+    {
+      "id": 11,
+      "scene": "T04_reality",
+      "caption": "But most Jews were never rich.",
+      "vo": "But most Jews were never rich.",
+      "start": 43.885,
+      "end": 45.818,
+      "duration": 1.933
+    },
+    {
+      "id": 12,
+      "scene": "T04_reality",
+      "caption": "Around 1900, millions lived in poverty in the Russian Empire's Pale of Settlement.",
+      "vo": "Around nineteen hundred, millions lived in poverty in the Russian Empire's Pale of Settlement.",
+      "start": 46.268,
+      "end": 51.591,
+      "duration": 5.323
+    },
+    {
+      "id": 13,
+      "scene": "T04_reality",
+      "caption": "Others crowded into New York tenements.",
+      "vo": "Others crowded into New York tenements.",
+      "start": 52.041,
+      "end": 54.386,
+      "duration": 2.345
+    },
+    {
+      "id": 14,
+      "scene": "T05_weapon",
+      "caption": "In 1903, a forged pamphlet claimed Jews secretly controlled the world's money.",
+      "vo": "In nineteen oh three, a forged pamphlet claimed Jews secretly controlled the world's money.",
+      "start": 54.886,
+      "end": 59.776,
+      "duration": 4.89
+    },
+    {
+      "id": 15,
+      "scene": "T05_weapon",
+      "caption": "The Nazis used that lie to justify genocide.",
+      "vo": "The Nazis used that lie to justify genocide.",
+      "start": 60.226,
+      "end": 63.336,
+      "duration": 3.11
+    },
+    {
+      "id": 16,
+      "scene": "T05_weapon",
+      "caption": "And today, Israel has one of the highest poverty rates in the developed world.",
+      "vo": "And today, Israel has one of the highest poverty rates in the developed world.",
+      "start": 64.036,
+      "end": 68.482,
+      "duration": 4.446
+    },
+    {
+      "id": 17,
+      "scene": "T06_close",
+      "caption": "So the real story isn't hidden money.",
+      "vo": "So the real story isn't hidden money.",
+      "start": 69.082,
+      "end": 71.294,
+      "duration": 2.211
+    },
+    {
+      "id": 18,
+      "scene": "T06_close",
+      "caption": "It's what happens when people are shut out of every door but one.",
+      "vo": "It's what happens when people are shut out of every door but one.",
+      "start": 71.744,
+      "end": 75.177,
+      "duration": 3.433
+    }
+  ]
+}

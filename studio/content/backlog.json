@@ -1346,6 +1346,60 @@
    "publication_url": null,
    "performance": null,
    "notes": null
+  },
+  {
+   "id": "PSY05",
+   "working_title": "Why Do People Think Jews Are Rich?",
+   "category": "History / myth-busting",
+   "premise": "Debunks the 'rich Jews' stereotype by tracing where it came from: the 1179 church ban on lending at interest, exclusion from guilds and land, literacy, heavy taxes and expulsions, Shylock, then the reality of mass poverty and the forged Protocols.",
+   "hooks": [
+    "Why do so many people think Jews are rich?",
+    "It started with one church rule, from 1179."
+   ],
+   "target_duration_s": 78,
+   "emotional_arc": [
+    "CURIOSITY",
+    "SURPRISE",
+    "INJUSTICE",
+    "REVERSAL"
+   ],
+   "key_visual_moments": [
+    "The question set big",
+    "FORBIDDEN stamp on canon law",
+    "GUILDS / LAND struck out, ONE DOOR LEFT",
+    "Expulsion map 1290 / 1492",
+    "FORGED stamp on the Protocols",
+    "The question struck out"
+   ],
+   "characters": null,
+   "environments": [
+    "cinematic-skill cork evidence wall, portrait"
+   ],
+   "props_and_effects": null,
+   "reusable_assets": [
+    "studio/films/psy05-rich-myth (cinematic-skill scene, fetch.py wrapper for Commons)"
+   ],
+   "research_sources": [
+    "Third Lateran Council 1179, canon 25",
+    "Botticini & Eckstein, The Chosen Few (2012)",
+    "Edict of Expulsion 1290; Alhambra Decree 1492",
+    "1897 Russian census (YIVO)",
+    "Riis, How the Other Half Lives (1890)",
+    "The Times 1921 (Protocols exposed)",
+    "Israel NII / OECD poverty, 2023"
+   ],
+   "factual_caveats": [
+    "Sensitive topic: framed strictly as debunking a stereotype",
+    "Israel is 'one of the highest' (2nd after Costa Rica), not 'the highest'"
+   ],
+   "estimated_credits": 0,
+   "estimated_production_days": 1,
+   "editorial_score": null,
+   "research_status": "done",
+   "production_status": "delivered for owner review (renders/psy05_rich_myth.mp4)",
+   "publication_url": null,
+   "performance": null,
+   "notes": "Built with Moh4696/cinematic-skill (MIT); 8 public-domain archive images; Kokoro TTS; music Kevin MacLeod 'Investigations' CC BY 4.0 (credit required)."
   }
  ],
  "content_categories": [

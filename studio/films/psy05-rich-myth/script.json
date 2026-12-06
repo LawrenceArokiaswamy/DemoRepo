@@ -1,0 +1,180 @@
+{
+ "title": "Why Do People Think Jews Are Rich?",
+ "takes": [
+  {
+   "take": "T01_cold_open",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Why do so many people think Jews are rich?",
+     "spoken": "Why do so many people think Jews are rich?",
+     "hero": "the question, set big",
+     "typed": "WHY DO PEOPLE THINK JEWS ARE RICH?",
+     "gap_after": 0.5
+    },
+    {
+     "id": 2,
+     "text": "The answer starts with one church rule, from 1179.",
+     "spoken": "The answer starts with one church rule, from eleven seventy-nine.",
+     "hero": "the year, set big",
+     "typed": "1179",
+     "gap_after": 0.6
+    }
+   ]
+  },
+  {
+   "take": "T02_one_door",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Church law banned Christians from lending money at interest.",
+     "spoken": "Church law banned Christians from lending money at interest.",
+     "hero": "medieval manuscript; stamp FORBIDDEN on 'banned'",
+     "typed": "LENDING AT INTEREST"
+    },
+    {
+     "id": 4,
+     "text": "But kings and merchants still needed loans.",
+     "spoken": "But kings and merchants still needed loans.",
+     "hero": "medieval king portrait",
+     "typed": ""
+    },
+    {
+     "id": 5,
+     "text": "In much of Europe, Jews were shut out of craft guilds, and often from owning land.",
+     "spoken": "In much of Europe, Jews were shut out of craft guilds, and often from owning land.",
+     "hero": "two cards crossed out: GUILDS, LAND",
+     "typed": "NO GUILDS · NO LAND"
+    },
+    {
+     "id": 6,
+     "text": "Lending was one of the few trades left open to them.",
+     "spoken": "Lending was one of the few trades left open to them.",
+     "hero": "card ONE DOOR, highlighted",
+     "typed": "ONE DOOR LEFT"
+    },
+    {
+     "id": 7,
+     "text": "And religious law expected fathers to teach their sons to read, so literacy was unusually common.",
+     "spoken": "And religious law expected fathers to teach their sons to read, so literacy was unusually common.",
+     "hero": "Hebrew manuscript page",
+     "typed": "READ · WRITE · COUNT",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T03_expelled",
+   "lines": [
+    {
+     "id": 8,
+     "text": "Rulers taxed these lenders heavily, then expelled them when it suited them.",
+     "spoken": "Rulers taxed these lenders heavily, then expelled them when it suited them.",
+     "hero": "map of Europe",
+     "typed": ""
+    },
+    {
+     "id": 9,
+     "text": "England in 1290. Spain in 1492.",
+     "spoken": "England in twelve ninety. Spain in fourteen ninety-two.",
+     "hero": "two map pins; EXPELLED stamps on each year",
+     "typed": "1290 · 1492"
+    },
+    {
+     "id": 10,
+     "text": "By 1600, the stereotype was on stage, as Shakespeare's moneylender, Shylock.",
+     "spoken": "By sixteen hundred, the stereotype was on stage, as Shakespeare's moneylender, Shylock.",
+     "hero": "1600 title page of The Merchant of Venice",
+     "typed": "",
+     "gap_after": 0.6
+    }
+   ]
+  },
+  {
+   "take": "T04_reality",
+   "lines": [
+    {
+     "id": 11,
+     "text": "But most Jews were never rich.",
+     "spoken": "But most Jews were never rich.",
+     "hero": "big type",
+     "typed": "MOST WERE NEVER RICH"
+    },
+    {
+     "id": 12,
+     "text": "Around 1900, millions lived in poverty in the Russian Empire's Pale of Settlement.",
+     "spoken": "Around nineteen hundred, millions lived in poverty in the Russian Empire's Pale of Settlement.",
+     "hero": "map of the Pale of Settlement",
+     "typed": "1897 CENSUS · ABOUT 5 MILLION JEWS"
+    },
+    {
+     "id": 13,
+     "text": "Others crowded into New York tenements.",
+     "spoken": "Others crowded into New York tenements.",
+     "hero": "Jacob Riis tenement photograph",
+     "typed": "",
+     "gap_after": 0.5
+    }
+   ]
+  },
+  {
+   "take": "T05_weapon",
+   "lines": [
+    {
+     "id": 14,
+     "text": "In 1903, a forged pamphlet claimed Jews secretly controlled the world's money.",
+     "spoken": "In nineteen oh three, a forged pamphlet claimed Jews secretly controlled the world's money.",
+     "hero": "pamphlet; stamp FORGED on 'forged'",
+     "typed": "1903"
+    },
+    {
+     "id": 15,
+     "text": "The Nazis used that lie to justify genocide.",
+     "spoken": "The Nazis used that lie to justify genocide.",
+     "hero": "dark card 1933–1945",
+     "typed": "1933–1945",
+     "gap_after": 0.7
+    },
+    {
+     "id": 16,
+     "text": "And today, Israel has one of the highest poverty rates in the developed world.",
+     "spoken": "And today, Israel has one of the highest poverty rates in the developed world.",
+     "hero": "counter card",
+     "typed": "ISRAEL · TOP POVERTY RATES IN THE OECD",
+     "gap_after": 0.6
+    }
+   ]
+  },
+  {
+   "take": "T06_close",
+   "lines": [
+    {
+     "id": 17,
+     "text": "So the real story isn't hidden money.",
+     "spoken": "So the real story isn't hidden money.",
+     "hero": "the question again, crossed out",
+     "typed": ""
+    },
+    {
+     "id": 18,
+     "text": "It's what happens when people are shut out of every door but one.",
+     "spoken": "It's what happens when people are shut out of every door but one.",
+     "hero": "pull back: the whole board",
+     "typed": ""
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "1179: Third Lateran Council, canon 25, condemned 'manifest usurers' among Christians (denial of communion and Christian burial). Church teaching treated lending at interest between Christians as usury.",
+  "Exclusion from craft guilds (Christian confraternities) and frequent restrictions on Jewish land ownership in medieval Europe: standard in histories of medieval Jewry (e.g., Encyclopaedia Judaica 'Usury', 'Guilds'). Script says 'often', not 'always'.",
+  "Literacy: Botticini & Eckstein, The Chosen Few (Princeton, 2012): the rabbinic norm that fathers educate sons to read the Torah made literacy widespread and steered Jews toward urban, skilled occupations.",
+  "Heavy taxation then expulsion: England tallaged Jewish lenders heavily under Henry III and Edward I; Edward I's Edict of Expulsion, 18 July 1290. Spain: Alhambra Decree, 31 March 1492.",
+  "Shylock: The Merchant of Venice, written c. 1596-1598, first printed in the 1600 quarto ('By 1600').",
+  "Pale of Settlement: the 1897 Russian census counted about 5 million Jews in the Russian Empire, the great majority inside the Pale; widespread poverty is documented (e.g., YIVO Encyclopedia).",
+  "New York: Jacob Riis photographed Lower East Side tenements in the 1880s-1890s ('How the Other Half Lives', 1890), where many Jewish immigrants lived.",
+  "1903: The Protocols of the Elders of Zion, a fabricated text, first serialized in the Russian newspaper Znamya in 1903; it alleges a Jewish plot for world domination including control of finance. Proven a forgery (The Times, 1921).",
+  "Nazi propaganda used the Protocols and the 'Jewish finance' myth; the Holocaust, 1933-1945 framing for the Nazi period.",
+  "Israel poverty: re-checked Dec 2026. Israel's poverty rate is about 20.7% (2023, National Insurance Institute, OECD method), second-highest in the OECD after Costa Rica; OECD average about 11.6% (Globes; OECD). The script says 'one of the highest', which is accurate. Do not say 'the highest'."
+ ]
+}

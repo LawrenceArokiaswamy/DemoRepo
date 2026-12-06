@@ -1,0 +1,100 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Church canon law manuscript (Decretum Gratiani), 12th-13th c.",
+   "kind": "doc",
+   "commons": "File:Gratianus, Decretum ; Magister Rolandus, Glossae in Decretum Gratiani ; Nicolaus Maniacutius, Versus ad incorrupta pontificum nomina conservanda. - btv1b10543244h (089 of 600).jpg",
+   "crop": [
+    0.08,
+    0.06,
+    0.92,
+    0.62
+   ],
+   "file": "P01_Gratianus_Decretum_Magister_Rolandus_Glossae_in_.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File%3AGratianus%2C_Decretum_%3B_Magister_Rolandus%2C_Glossae_in_Decretum_Gratiani_%3B_Nicolaus_Maniacutius%2C_Versus_ad_incorrupta_pontificum_nomina_conservanda._-_btv1b10543244h_%28089_of_600%29.jpg",
+   "credit": "Gratianus, Decretum, manuscript (Bibliothèque nationale de France, Gallica btv1b10543244h)",
+   "license": "Public domain",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "Edward I of England, Genealogical Chronicle of English kings, c. 1300-1340",
+   "kind": "photo",
+   "commons": "File:Edward I of England in the Genealogical Chronicle of English kings.png",
+   "file": "P02_Edward_I_of_England_in_the_Genealogical_Chronicl.png",
+   "source": "https://commons.wikimedia.org/wiki/File%3AEdward_I_of_England_in_the_Genealogical_Chronicle_of_English_kings.png",
+   "credit": "Anonymous, Genealogical Chronicle of English kings (c. 1300–1340)",
+   "license": "Public domain",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "Kennicott Bible, Hebrew manuscript, Corunna, Spain, 1476",
+   "kind": "doc",
+   "commons": "File:Kennicott Bible 1.jpg",
+   "file": "P03_Kennicott_Bible_1.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File%3AKennicott_Bible_1.jpg",
+   "credit": "Kennicott Bible, Corunna, Spain, 1476 (Bodleian Library)",
+   "license": "Public domain",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "Alhambra Decree expelling the Jews of Spain, 1492",
+   "kind": "doc",
+   "commons": "File:Alhambra Decree.jpg",
+   "file": "P04_Alhambra_Decree.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File%3AAlhambra_Decree.jpg",
+   "credit": "Alhambra Decree, 1492 (Commons upload by Goodoldpolonius2)",
+   "license": "Public domain",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "Title page of the first quarto of The Merchant of Venice, 1600",
+   "kind": "doc",
+   "commons": "File:Merchant venice tp.jpg",
+   "file": "P05_Merchant_venice_tp.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File%3AMerchant_venice_tp.jpg",
+   "credit": "Title page of the first quarto of The Merchant of Venice, 1600",
+   "license": "Public domain",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "what": "Pale of Settlement map, Central Statistical Committee of the Russian Empire, 1884",
+   "kind": "doc",
+   "commons": "File:Pale-of-settlement-1884.jpg",
+   "file": "P06_Pale_of_settlement_1884.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Pale-of-settlement-1884.jpg",
+   "credit": "Central Statistical Committee of the Russian Empire (1884)",
+   "license": "Public domain",
+   "license_ok": true
+  },
+  {
+   "id": "P07",
+   "what": "Jacob Riis, 'Ready for the Sabbath Eve in a coal cellar', a cobbler in Ludlow Street, New York, 1895",
+   "kind": "photo",
+   "commons": "File:Riis, Jacob A. - »Fertig für den Sabbathabend in einem Kohlenkeller« Ein Schuster in der Ludlow Street (Zeno Fotografie).jpg",
+   "file": "P07_Riis_Sabbath_Eve_coal_cellar_Ludlow_Street.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Riis,_Jacob_A._-_%C2%BBFertig_f%C3%BCr_den_Sabbathabend_in_einem_Kohlenkeller%C2%AB_Ein_Schuster_in_der_Ludlow_Street_(Zeno_Fotografie).jpg",
+   "credit": "Jacob A. Riis (1895)",
+   "license": "Public domain",
+   "license_ok": true
+  },
+  {
+   "id": "P08",
+   "what": "Title page of Serge Nilus's 1905 book that printed the forged Protocols (1920 facsimile)",
+   "kind": "doc",
+   "commons": "File:1905 Velikoe v malom - Serge Nilus - Title page - Facsimile - 1920.jpg",
+   "file": "P08_Nilus_1905_title_page_facsimile.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:1905_Velikoe_v_malom_-_Serge_Nilus_-_Title_page_-_Facsimile_-_1920.jpg",
+   "credit": "Unknown author (1905; 1920 facsimile)",
+   "license": "Public domain",
+   "license_ok": true
+  }
+ ],
+ "recreations": []
+}

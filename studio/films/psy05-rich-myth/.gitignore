@@ -1,0 +1,11 @@
+out/
+__pycache__/
+audio/kokoro/
+audio/takes/
+audio/*.wav
+audio/music.mp3
+assets/raw/
+*.mp4
+audio/lines/
+audio/stems/
+assets/prep/*.png
