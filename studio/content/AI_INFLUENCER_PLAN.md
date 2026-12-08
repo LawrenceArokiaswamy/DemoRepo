@@ -154,7 +154,18 @@ Each folder gets a short README. Personal photos/voice still go in `personal/` (
 | OpenChatCut / OpenFilm | Visual timeline editors that Claude drives | Evaluate later (see below) |
 | cinematic-skill engine | Zero-credit documentary visuals | ✅ Already in use (PSY05) |
 | Higgsfield (MCP) | Clone, motion, lip-sync | ✅ Already connected |
-| Claude skills from a reel ("5 skills → your video editor", david_knowsai): **Ghost Editor, OpenMontage, FFmpeg Skill, Claude Shorts** | Editing skills that plug into Claude | Unverified — find each repo, check licence and what it does, adopt only what beats our current pipeline |
+
+**Claude skills from a reel ("5 skills → your video editor", david_knowsai) — researched Dec 2026:**
+
+| Skill | Repo / licence | What it does | Fit for us |
+|---|---|---|---|
+| **Ghost Editor** | github.com/kurbaitaev/ghost-editor · MIT | Raw talking-head video → finished vertical reel: captions kept off the face, B-roll, motion graphics, 7 styles, can reverse-engineer a reference edit | ⭐ **High — test first.** Our clone clips are talking-head footage; this is exactly the hook + body assembly step. Optional Gemini key sends frames to Google — skip it or approve it knowingly |
+| **OpenMontage** | github.com/calesthio/OpenMontage · AGPL-3.0 | Full agentic production pipeline: research → script → scene plan → assets → edit → self-review; its `video-edit` skill has ready FFmpeg recipes | **Medium — borrow ideas.** Overlaps with our pipeline; heavy. AGPL is fine for internal use (obligations apply if we distribute/serve the software) |
+| **Claude Shorts** | github.com/AgriciDaniel/claude-shorts · MIT | Long video → scored vertical clips with Remotion animated captions | **Low now.** We have no long videos. Revisit if the owner starts podcasts/lives/webinars (repurposing). GPU recommended (this container has none) |
+| **FFmpeg Skill** | several; most complete: github.com/kajisho5/ffmpeg-skill | FFmpeg recipes + self-check of output | **Low.** Claude already drives FFmpeg directly; optional reference only |
+| **Higgsfield** | MCP (connected) | Clone, motion, lip-sync | ✅ Already in use |
+
+Rule: read every skill's files before installing (skills are instructions Claude follows); install into the project, not globally, and log the choice in this plan.
 
 **Growth tactic seen in these posts:** "Comment KEYWORD and I'll DM you the link/cheat sheet" — these reels get 1,000+ comments (comments push reach). Plan: use it on tool/skill videos (pillar 6–7) with a free resource (e.g. a PDF cheat sheet); DM auto-reply via an Instagram-approved tool (e.g. ManyChat). Owner sets up and approves; Claude writes the resources.
 
@@ -210,7 +221,7 @@ Personal photos/voice go in **`personal/`** (git-ignored) — never commit them.
 ## 10. Next steps (in order)
 
 1. **Owner:** decide brand name, colour, language(s), first platform.
-2. **Claude:** set up the editing studio (§5a: folders + READMEs, Whisper, pick Remotion or HyperFrames), then build the AI-news editing template with a placeholder presenter (0 credits); deliver one sample "AI Today" video.
+2. **Claude:** set up the editing studio (§5a: folders + READMEs, Whisper, test Ghost Editor, pick Remotion or HyperFrames), then build the AI-news editing template with a placeholder presenter (0 credits); deliver one sample "AI Today" video.
 3. **Owner:** send photos + voice recording (into `personal/`).
 4. **Claude:** quote exact Higgsfield costs (character training, MAGI-2 vs Wan test, 2 pilots) and ElevenLabs plan → **owner approves**.
 5. **Claude:** create face + voice clone, make **2 pilot videos** (one "AI Today", one tool video) → owner reviews.
