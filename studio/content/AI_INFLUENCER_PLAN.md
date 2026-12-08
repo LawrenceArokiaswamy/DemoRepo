@@ -37,6 +37,30 @@ We create videos with AI **just like these creators**: realistic clone, realisti
 ## 2. Brand
 
 - **Niche:** AI — "what's happening in the AI world, every single day."
+- **Umbrella (one sentence the audience remembers):** *"AI news, and how to use it for your job, career and business."* Every topic must answer "why does this matter to **you**?"
+
+### Content pillars
+
+| # | Pillar | Examples | Slot |
+|---|---|---|---|
+| 1 | **AI news** | Model launches, company moves, big announcements | Video 1 "AI Today" |
+| 2 | **Interesting tech news** | Chips, robotics, gadgets, big-tech deals | Video 1 |
+| 3 | **AI breakthrough research** | New papers and results explained simply ("what this means for you") | Video 1 / 2 |
+| 4 | **AI political & policy news** | AI laws and regulation, government AI moves, AI in elections | Video 1 |
+| 5 | **AI & jobs** | Which jobs are changing, layoffs and hiring trends, what to do about it | Video 2 |
+| 6 | **AI tips & tools** | "This free tool does X", prompts, workflows | Video 2 |
+| 7 | **Skills for your career** | Skills that get you hired or promoted in the AI era | Video 2 |
+| 8 | **Careers** | Career moves, interviews, switching into AI roles | Video 2 |
+| 9 | **AI entrepreneurship** | Building with AI, side hustles, the owner's own journey from 9–5 to brand | Video 2 |
+
+**Weekly mix (14 videos):** 7 × news (pillars 1–4, daily) + 7 × value (pillars 5–9). Suggested value rotation: Mon jobs · Tue tool · Wed skill · Thu career · Fri entrepreneurship · Sat tool · Sun "my journey" (owner's own story — builds the personal brand and loyalty).
+
+**Pillar rules:**
+- **Political/policy news:** facts only, neutral, primary sources (government/official texts, major outlets), both sides where relevant; no party endorsements or opinion. One misstep here can get a new account mass-reported.
+- **Research:** link the paper; never overstate ("could", "early results") — no hype claims.
+- **Jobs & careers:** useful and hopeful, not fear-bait; no specific employment/legal/financial advice presented as guaranteed.
+- **Entrepreneurship:** no income claims or "get rich" promises (platforms restrict these).
+- Track performance **per pillar** in the weekly review; double down on what grows followers, drop what doesn't.
 - **Positioning:** openly an AI version of the owner (also satisfies platform AI-labelling rules).
 - **To decide (blocking the template build):**
   1. Brand / handle name (working name is fine)
@@ -50,8 +74,8 @@ We create videos with AI **just like these creators**: realistic clone, realisti
 
 | Slot | Format | Production |
 |---|---|---|
-| **Video 1 — "AI Today"** | Biggest AI story of the day in < 60 s | Made **same morning** (news is perishable) |
-| **Video 2 — Tool / Tip / Story** | "This free AI tool does X", "How AI is replacing Y", AI history stories | Made in a **weekly batch of 7** (evergreen) |
+| **Video 1 — "AI Today"** | Biggest story of the day in < 60 s (pillars 1–4: AI, tech, research, policy) | Made **same morning** (news is perishable) |
+| **Video 2 — Value** | Jobs, tools, skills, careers, entrepreneurship (pillars 5–9) | Made in a **weekly batch of 7** (evergreen) |
 
 **Every video:**
 1. **Hook (0–3 s):** the clone on camera with one bold claim/question.
