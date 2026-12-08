@@ -103,6 +103,37 @@ Reusable pieces already in the repo:
 - `studio/films/psy05-rich-myth/` — cinematic-skill scene, Commons fetch wrapper (`fetch.py`), portrait caption patch (`tools/burn.py`, `tools/captions.py`)
 - Tools on the dev container (rebuild if the container is new): venv `/home/user/tools/cine-venv` (skia, numpy, pillow, scipy), ffmpeg in `/home/user/tools/ffmpeg-master-latest-linux64-gpl/bin`, Kokoro TTS (placeholder voice) in `/home/user/lemomo-ai/lemo-opuscar/.venv`
 
+### 5a. Editing studio setup (from creator tips the owner collected, Dec 2026)
+
+Sources: an Instagram post (baptisteodonovan, 25 Nov) on visual editors for Claude, and a YouTube Short (AbdulMoizCreator, "How to Edit like a Pro with Claude"). Tool claims (star counts, features) are **unverified** — check each repo before installing.
+
+**Folder structure (adopt):** `studio/ai-brand/`
+| Folder | What goes in it |
+|---|---|
+| `References/` | Notes + links on videos whose style we like (study only — never reuse their footage) |
+| `Approved Videos/` | Owner-approved finished edits — Claude learns the house style from these |
+| `Editing Style/` | Written style guide: pacing, cut rhythm, caption rules, transitions, SFX |
+| `Brand Kit/` | Logo, colours, fonts, intro/outro, "AI TODAY" badge, music list with licences |
+| `Raw/` | One folder per video: script, sources, voice, clone clips |
+| `Exports/` | Final 9:16 MP4s per platform (gitignored; masters stay out of git) |
+| `Tools/` | Editing scripts and templates |
+Each folder gets a short README. Personal photos/voice still go in `personal/` (git-ignored).
+
+**Tools:**
+| Tool | Job | Status / verdict |
+|---|---|---|
+| FFmpeg | Cuts, assembly, exports | ✅ Already in use |
+| Whisper | Word-level timings so cuts and captions land on the word | ✅ Adopt (ElevenLabs can also return timestamps) |
+| Remotion | Titles + motion graphics in code | Evaluate — free for individuals/small teams; company licence needed above a size threshold |
+| HyperFrames (HeyGen) | HTML → video, animated overlays, editable by hand | Evaluate vs Remotion; pick **one** |
+| yt-dlp | Download reference reels | Only for private style study; respect platform terms and copyright |
+| OpenChatCut / OpenFilm | Visual timeline editors that Claude drives | Evaluate later (see below) |
+| cinematic-skill engine | Zero-credit documentary visuals | ✅ Already in use (PSY05) |
+
+**The valid point in the tips:** editing "blind" (render the whole video, then fix) is slow and costs Claude usage. Fixes:
+1. **Preview before full render** — Claude already renders still frames and low-res drafts first (PSY05 workflow); keep this as a rule.
+2. **A visual timeline the owner can tweak** (OpenChatCut / OpenFilm / HyperFrames studio): owner drags a clip instead of asking for a re-render. Test one during setup; adopt only if it works headless in this cloud environment or on the owner's computer.
+
 ---
 
 ## 6. Posting system
@@ -149,7 +180,7 @@ Personal photos/voice go in **`personal/`** (git-ignored) — never commit them.
 ## 10. Next steps (in order)
 
 1. **Owner:** decide brand name, colour, language(s), first platform.
-2. **Claude:** build the AI-news editing template with a placeholder presenter (0 credits); deliver one sample "AI Today" video.
+2. **Claude:** set up the editing studio (§5a: folders + READMEs, Whisper, pick Remotion or HyperFrames), then build the AI-news editing template with a placeholder presenter (0 credits); deliver one sample "AI Today" video.
 3. **Owner:** send photos + voice recording (into `personal/`).
 4. **Claude:** quote exact Higgsfield costs (character training, MAGI-2 vs Wan test, 2 pilots) and ElevenLabs plan → **owner approves**.
 5. **Claude:** create face + voice clone, make **2 pilot videos** (one "AI Today", one tool video) → owner reviews.
