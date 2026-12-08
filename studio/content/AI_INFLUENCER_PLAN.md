@@ -1,0 +1,160 @@
+# AI Clone Influencer — Plan & Handoff
+
+> **For a new Claude Code session:** read this file first, then `CLAUDE.md` and `STUDIO_PRODUCTION_BIBLE.md`.
+> Everything below is the agreed plan so far (December 2026). Continue from **§10 Next steps**.
+
+---
+
+## 1. Goal
+
+- Build a **personal AI brand**: an AI clone of the owner (face + voice) presenting **AI news and AI content**.
+- **Target:** 1,000,000 followers in 6 months.
+- **Cadence:** **2 videos every day** (~60/month, ~360 over 6 months), on **YouTube Shorts, Instagram Reels, TikTok and Facebook**.
+- **Why:** build an independent brand and income so the owner is not dependent on a 9–5 (layoff risk). Keep the job until the brand earns money; the system must need only minutes a day from the owner.
+- **Inspiration:** creators who publish hundreds of AI-assisted videos a month without filming (the owner named Varun Mayya and Vaibhav Sisinty). **Learn from their formats** (fast hooks, one idea per video, daily consistency) — **do not copy** their look, catchphrases or style. The brand must be clearly the owner's own.
+
+### Honest expectations
+1M in 6 months is rare. Volume gives many chances, but **retention (first 3 s) and repeat viewers** decide growth. Track weekly and adjust.
+
+| Checkpoint | On pace if… |
+|---|---|
+| Month 2 | ~10K followers |
+| Month 4 | ~100K followers (1M becomes realistic) |
+
+---
+
+## 2. Brand
+
+- **Niche:** AI — "what's happening in the AI world, every single day."
+- **Positioning:** openly an AI version of the owner (also satisfies platform AI-labelling rules).
+- **To decide (blocking the template build):**
+  1. Brand / handle name (working name is fine)
+  2. Brand colour (e.g. electric blue, neon green, orange)
+  3. Language: English only, or also Hindi / Tamil versions (same visuals, second voice track = more reach)
+  4. First platform focus (suggested: YouTube Shorts + TikTok, cross-post to IG + FB)
+
+---
+
+## 3. Content format (2 per day)
+
+| Slot | Format | Production |
+|---|---|---|
+| **Video 1 — "AI Today"** | Biggest AI story of the day in < 60 s | Made **same morning** (news is perishable) |
+| **Video 2 — Tool / Tip / Story** | "This free AI tool does X", "How AI is replacing Y", AI history stories | Made in a **weekly batch of 7** (evergreen) |
+
+**Every video:**
+1. **Hook (0–3 s):** the clone on camera with one bold claim/question.
+2. **Body:** zero-credit motion graphics — headlines, product screenshots, charts, logos, "AI TODAY" badge, a cut every 1–2 s.
+3. **Close:** the clone — "Follow for AI news every day."
+4. Fact-checked: every news script keeps its **source links** (a wrong claim hurts a news brand badly).
+
+---
+
+## 4. Tech stack (agreed direction)
+
+| Job | Tool | Notes |
+|---|---|---|
+| Face (clone on screen) | **Higgsfield** — Soul/character training + talking avatar / lip-sync (candidates: **MAGI-2**, Wan 2.7) | Connected via MCP. Run a MAGI-2 vs Wan head-to-head test first (~20 credits: MAGI ~12.5 + Wan 720p ~7.5) |
+| Voice | **ElevenLabs** — Professional Voice Clone | Best realism; ~$22/mo Creator plan (verify current price). New paid service → owner approval required |
+| Body visuals | **cinematic-skill engine** (`Moh4696/cinematic-skill`, MIT) — same engine as PSY05 | **0 credits.** Proven in `studio/films/psy05-rich-myth/` |
+| Research / scripts | Claude, from primary sources (OpenAI, Google, Anthropic, Meta, Hugging Face blogs; The Verge, TechCrunch) | Keep links per script |
+| Editing | **Claude** (see §5) | Owner never opens an editor |
+| Posting | Scheduler: **Metricool or Buffer** (~$20/mo, verify) connected to all 4 accounts | Owner connects accounts and approves; see §6 |
+
+### Cost estimate (verify with `get_cost` / estimates before spending)
+
+| Approach | Credits / video | Credits / month (60 videos) |
+|---|---|---|
+| Clone on screen the whole video | ~20–25 | ~1,300+ |
+| **Clone only for hook + close (recommended)** | **~5–8** | **~300–500** |
+| One-time setup (training, voice, model test) | — | ~20–30 total |
+
+Plus ElevenLabs (~$22/mo) and scheduler (~$20/mo). **No credits have been spent on this project yet.**
+
+---
+
+## 5. Claude-edited pipeline (to build)
+
+| Step | What Claude does |
+|---|---|
+| 1. Script | 45–60 s script from verified sources; hook in line 1 |
+| 2. Voice | Generate in the owner's ElevenLabs clone |
+| 3. Face | Higgsfield talking clips for hook + close, lip-synced to the voice |
+| 4. Visuals | Headlines, screenshots, charts, logos, "AI TODAY" badge, cut per sentence |
+| 5. Pacing | Punch-in zooms, cuts every 1–2 s, pop/whoosh SFX, progress bar |
+| 6. Captions | Large word-by-word captions in brand colour, clear of platform UI (portrait patch already exists: `studio/films/psy05-rich-myth/tools/`) |
+| 7. Audio | Music ducked under voice, loudness-normalised per platform |
+| 8. Export | 9:16 MP4 per platform + thumbnail, title, caption, hashtags per platform |
+
+**Build first:** a reusable **AI-news editing template** (brand look, captions, badges, transitions) with a placeholder presenter — 0 credits — then swap in the clone when the face/voice are ready.
+
+Reusable pieces already in the repo:
+- `studio/films/psy05-rich-myth/` — cinematic-skill scene, Commons fetch wrapper (`fetch.py`), portrait caption patch (`tools/burn.py`, `tools/captions.py`)
+- Tools on the dev container (rebuild if the container is new): venv `/home/user/tools/cine-venv` (skia, numpy, pillow, scipy), ffmpeg in `/home/user/tools/ffmpeg-master-latest-linux64-gpl/bin`, Kokoro TTS (placeholder voice) in `/home/user/lemomo-ai/lemo-opuscar/.venv`
+
+---
+
+## 6. Posting system
+
+- Daily: Claude delivers finished videos + per-platform captions/hashtags → **owner approves (≈2 min/day)** → scheduler posts at best times on all 4 platforms.
+- **Claude never publishes** (standing rule in `CLAUDE.md`). The owner keeps the final approval; the scheduler does the posting.
+- Label every video as AI-generated on each platform (YouTube, TikTok, Instagram, Facebook all require it for realistic AI content).
+
+---
+
+## 7. Weekly operating rhythm (protects Claude usage — a limited resource)
+
+| When | Work |
+|---|---|
+| Once a week (1 session) | Batch 7 evergreen videos (Video 2 slot) + plan topics |
+| Each morning (short session) | 1 "AI Today" video from that day's top story |
+| Weekly review | Retention, follows per video, best hooks → adjust formats |
+
+---
+
+## 8. Owner inputs needed
+
+1. **10–20 photos** of the owner: different angles and lighting, clear face, some upper-body, no sunglasses / heavy filters.
+2. **1–2 minute voice recording**: natural reading, quiet room, phone is fine.
+3. Brand / handle name, brand colour, language(s), first platform (see §2).
+4. Approvals: Higgsfield setup quote, ElevenLabs plan, scheduler choice.
+
+Personal photos/voice go in **`personal/`** (git-ignored) — never commit them.
+
+---
+
+## 9. Standing rules (from `CLAUDE.md` — apply here)
+
+- Never spend Higgsfield credits or add paid services without explicit owner approval; **quote first** (`get_cost: true` / estimate tools). Owner's earlier guideline: ~10–20 credits per video.
+- Never publish anything; deliver to the owner for approval.
+- Finished episodes get the full publishing package (Bible §K): thumbnail, vertical cover, 3 titles, description, exactly 5 hashtags, tags, metadata.
+- Treat Claude usage as limited: reuse tools, batch renders, no unneeded redesigns.
+- Committed files < 50 MB; videos are not auto-committed in `final_videos/`.
+- Don't put private owner info into external services.
+- Develop on branch `claude/eager-volta-ovkg46` (or the branch the new session is given).
+
+---
+
+## 10. Next steps (in order)
+
+1. **Owner:** decide brand name, colour, language(s), first platform.
+2. **Claude:** build the AI-news editing template with a placeholder presenter (0 credits); deliver one sample "AI Today" video.
+3. **Owner:** send photos + voice recording (into `personal/`).
+4. **Claude:** quote exact Higgsfield costs (character training, MAGI-2 vs Wan test, 2 pilots) and ElevenLabs plan → **owner approves**.
+5. **Claude:** create face + voice clone, make **2 pilot videos** (one "AI Today", one tool video) → owner reviews.
+6. **Owner:** sign up for scheduler, connect YouTube / Instagram / TikTok / Facebook.
+7. **Launch:** 2 videos/day; weekly review of metrics.
+
+### Prompt to start the new session
+```
+Read studio/content/AI_INFLUENCER_PLAN.md, CLAUDE.md and STUDIO_PRODUCTION_BIBLE.md.
+Continue the AI clone influencer plan from §10 Next steps.
+Brand name: ___  Colour: ___  Language(s): ___  First platform: ___
+```
+
+---
+
+## Related status (other work in this repo)
+
+- **PSY05 "Why Do People Think Jews Are Rich?"** (myth-busting history short, 0 credits) — delivered for owner review at `renders/psy05_rich_myth.mp4` (+ `.srt`). Publishing package pending approval. Music credit required: "Investigations" by Kevin MacLeod (CC BY 4.0).
+- PSY03 / PSY04 renders are also awaiting owner review in `renders/`.
