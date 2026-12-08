@@ -153,6 +153,12 @@ Each folder gets a short README. Personal photos/voice still go in `personal/` (
 | yt-dlp | Download reference reels | Only for private style study; respect platform terms and copyright |
 | OpenChatCut / OpenFilm | Visual timeline editors that Claude drives | Evaluate later (see below) |
 | cinematic-skill engine | Zero-credit documentary visuals | ✅ Already in use (PSY05) |
+| Higgsfield (MCP) | Clone, motion, lip-sync | ✅ Already connected |
+| Claude skills from a reel ("5 skills → your video editor", david_knowsai): **Ghost Editor, OpenMontage, FFmpeg Skill, Claude Shorts** | Editing skills that plug into Claude | Unverified — find each repo, check licence and what it does, adopt only what beats our current pipeline |
+
+**Growth tactic seen in these posts:** "Comment KEYWORD and I'll DM you the link/cheat sheet" — these reels get 1,000+ comments (comments push reach). Plan: use it on tool/skill videos (pillar 6–7) with a free resource (e.g. a PDF cheat sheet); DM auto-reply via an Instagram-approved tool (e.g. ManyChat). Owner sets up and approves; Claude writes the resources.
+
+**Format note:** "N tools/skills that turn Claude into X" is itself a proven Video 2 format for our tips pillar.
 
 **The valid point in the tips:** editing "blind" (render the whole video, then fix) is slow and costs Claude usage. Fixes:
 1. **Preview before full render** — Claude already renders still frames and low-res drafts first (PSY05 workflow); keep this as a rule.
