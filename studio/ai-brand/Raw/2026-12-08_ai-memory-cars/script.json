@@ -1,0 +1,100 @@
+{
+  "slug": "2026-12-08_ai-memory-cars",
+  "slot": "Video 1 - AI Today",
+  "pillar": "2 Interesting tech news",
+  "status": "DRAFT - placeholder voice and presenter, for template review only",
+  "presenter": "personal/clone-photos/launch/4_black-bomber_purple-blue-neon.png",
+  "beats": [
+    {
+      "say": "AI is about to make your next car more expensive.",
+      "shot": {
+        "type": "presenter",
+        "frame": "wide"
+      }
+    },
+    {
+      "say": "Here's why.",
+      "shot": {
+        "type": "presenter",
+        "frame": "punch"
+      }
+    },
+    {
+      "say": "AI data centers are buying up the world's memory chips.",
+      "shot": {
+        "type": "headline",
+        "kicker": "CHIPS",
+        "headline": "AI data centers are soaking up the world's memory chips"
+      }
+    },
+    {
+      "say": "Chipmakers are moving their factories to the memory AI servers need, because it pays more.",
+      "shot": {
+        "type": "flow",
+        "from": "Phone, PC & car memory",
+        "to": "AI server memory (HBM)",
+        "note": "Higher margins, huge orders"
+      }
+    },
+    {
+      "say": "So everyone else pays more. One type of car memory chip jumped about 70% in a year.",
+      "shot": {
+        "type": "stat",
+        "value": 70,
+        "prefix": "+",
+        "suffix": "%",
+        "label": "Price of one type of car memory chip, in one year (Jan 2026)",
+        "source": "S&P Global Mobility"
+      }
+    },
+    {
+      "say": "The memory inside one car now costs $100 to $300, up from $50 to $100, five years ago.",
+      "shot": {
+        "type": "compare",
+        "before": "$50-100",
+        "before_label": "5 years ago",
+        "after": "$100-300",
+        "after_label": "today",
+        "label": "Memory chips inside one car",
+        "source": "Consumer Reports"
+      }
+    },
+    {
+      "say": "And it's not just cars. Phones, laptops and consoles use the same chips.",
+      "shot": {
+        "type": "list",
+        "title": "Also getting pricier",
+        "items": [
+          "Cars",
+          "Phones",
+          "Laptops",
+          "Game consoles"
+        ]
+      }
+    },
+    {
+      "say": "Analysts don't expect real relief before late 2027.",
+      "shot": {
+        "type": "stat",
+        "value": "Late 2027",
+        "label": "Earliest relief, analysts say. Normal prices: maybe 2030",
+        "source": "PCWorld"
+      }
+    },
+    {
+      "say": "So if a new car or laptop is on your list, this matters to you.",
+      "shot": {
+        "type": "presenter",
+        "frame": "wide"
+      }
+    },
+    {
+      "say": "Follow for AI news, every single day.",
+      "shot": {
+        "type": "presenter",
+        "frame": "punch"
+      }
+    }
+  ],
+  "date_label": "DEC 8, 2026"
+}

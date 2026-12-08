@@ -1,0 +1,17 @@
+{
+  "_note": "WORKING VALUES (placeholders) until the owner picks the brand name and colour (plan section 2). Change here; every video picks it up.",
+  "name": "AI TODAY",
+  "handle": "@yourhandle",
+  "accent": "#2E7BFF",
+  "accent_dark": "#0B2A66",
+  "bg_top": "#05070D",
+  "bg_bottom": "#0B1426",
+  "text": "#FFFFFF",
+  "muted": "#9FB0CC",
+  "font_black": "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf",
+  "font_bold": "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf",
+  "font_semibold": "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf",
+  "caption_font": "Inter Display Black",
+  "placeholder_voice": "am_michael",
+  "voice_speed": 1.08
+}

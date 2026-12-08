@@ -1,3 +1,7 @@
 renders/vasa_final_review.mp4
 renders/ep03_final_master.mp4
 personal/
+# AI brand: video masters never committed
+studio/ai-brand/Exports/*
+!studio/ai-brand/Exports/README.md
+studio/ai-brand/Raw/*/build/

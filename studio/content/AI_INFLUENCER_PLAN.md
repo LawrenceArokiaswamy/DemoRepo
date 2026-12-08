@@ -276,3 +276,19 @@ Proposed head-to-head test: MAGI-2 1080p + Wan 2.7 720p = **20 credits** — **a
 3. Brand/handle name, brand colour, language(s), first platform (§2).
 
 **Next for Claude:** upload image #4 + voice → run the two test clips → owner picks a model → set up the editing studio (§5a) and build the AI-news template → 2 pilot videos.
+
+### Update 2026-12-08 (session on `claude/eager-volta-ovkg46`)
+**Done (0 credits spent)**
+- Photos: the owner sent **29 unique photos** (12+ outfits: studio, neon, café, park, home office, grey backdrop). Saved in git-ignored `personal/clone-photos/all/`; the 6 launch frames are labelled in `personal/clone-photos/launch/`.
+- Higgsfield: balance **222.77 credits**; no Soul characters trained yet; 2 free "cameo" generations on the account (not yet checked what they cover).
+- Editing studio (§5a): `studio/ai-brand/` folders + READMEs; tools rebuilt (Python 3.12 venv: Kokoro placeholder voice, faster-whisper word timings). Environment network: Hugging Face hosts added for model downloads.
+- **AI-news template built:** `studio/ai-brand/Tools/build_news.py` (presenter push-ins, headline/stat/compare/flow/list cards, badge + progress bar, word-by-word captions, SFX + synth bed, -14 LUFS). Style: `studio/ai-brand/Editing Style/STYLE_GUIDE.md`. Working brand values (placeholders): name "AI TODAY", colour electric blue `#2E7BFF` in `Brand Kit/brand.json`.
+- **Sample "AI Today" video:** "AI is making your next car more expensive" (45 s), `studio/ai-brand/Exports/2026-12-08_ai-memory-cars.mp4` (git-ignored; contains the owner's photo). Placeholder voice + still presenter. QA: 1080x1920, 30 fps, AAC 48 kHz, -14.3 LUFS, no black/frozen frames. Sources in `Raw/2026-12-08_ai-memory-cars/sources.md`; the widely repeated "$300 per car" figure was dropped (not confirmed at a primary source).
+- Noted: the Bible's narrator voice already runs ElevenLabs through Higgsfield (`generate_audio`), and Higgsfield has `create_voice`: the owner's voice clone may not need a separate ElevenLabs subscription. To be quoted.
+
+**Waiting on the owner**
+1. Feedback on the sample video and the template look.
+2. Brand name, colour, language(s), first platform (§2).
+3. Voice audio (recording, or clips from past videos via a shared laptop folder).
+4. Approvals: Soul training on 20 photos (cost not quotable in advance); the 20-credit MAGI-2 vs Wan test.
+5. Laptop folder `AI Brand/` (My Footage, References, ...) shared through the Claude desktop app → Settings → Claude Code → Remote Control.
