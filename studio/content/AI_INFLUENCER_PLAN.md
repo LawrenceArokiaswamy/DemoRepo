@@ -201,34 +201,14 @@ Rule: read every skill's files before installing (skills are instructions Claude
 
 ---
 
-## 8. Owner inputs needed
+## 8. Owner inputs
 
-**Simplified start (decided Dec 2026): ONE high-quality "podcast set" image is enough to launch.** Higgsfield's Wan 2.7 (start image + your voice audio → lip-synced video) and MAGI-2 (reference image + audio) animate a single photo. Fixed set = consistent brand, cheaper, faster. Use 2–3 set images (front, 3/4 angle, close-up) for variety; keep clone clips short (5–8 s). The 20-photo set below is only needed later, for full character training (the owner in new scenes, outfits and B-roll). Prompts for the set image: `CLONE_PHOTO_PROMPTS.md`.
+- ✅ **Images: DONE.** The owner has generated all his images, including the 6 launch frames (§11). **Do not ask the owner for more photos or bring up photo requirements.**
+- **Voice:** a 1–2 min recording for the first test / ElevenLabs Instant clone; ~30+ min later for the Professional clone.
+- Brand / handle name, brand colour, language(s), first platform (§2).
+- Approvals: Higgsfield test (§11), ElevenLabs plan, scheduler choice.
 
-Later (optional) — 1. **20 photos** of the owner (shot list):
-   | # | Framing | Angle | Expression |
-   |---|---|---|---|
-   | 1–3 | Close-up (head + shoulders) | Straight to camera | Neutral · closed smile · big smile |
-   | 4–5 | Close-up | 3/4 left | Neutral · smile |
-   | 6–7 | Close-up | 3/4 right | Neutral · smile |
-   | 8 | Close-up | Side profile left | Neutral |
-   | 9 | Close-up | Side profile right | Neutral |
-   | 10 | Close-up | Camera slightly above | Smile |
-   | 11 | Close-up | Camera slightly below | Neutral / confident |
-   | 12–13 | Close-up | Straight | Mid-sentence (talking) · thinking/serious |
-   | 14–16 | Waist up | Front · 3/4 left · 3/4 right | Natural, hands visible (explaining gesture) |
-   | 17 | Waist up | Front | Laughing |
-   | 18–19 | Full body | Front · 3/4 | Standing naturally |
-   | 20 | Waist up, seated at desk | Front | As if presenting ("brand shot") |
-   - **Variety:** 3–4 outfits (incl. the planned signature on-camera outfit), 3+ locations, daylight by a window + indoor + outdoor shade.
-   - **Rules:** only the owner in frame; rear camera; no filters/beauty mode/portrait blur; no sunglasses, hats or hair over the face; glasses only if worn on camera (be consistent); taken within the last few months; send as original files (not WhatsApp-compressed).
-   - **Bonus:** a 30–60 s video talking to camera (front, good light) — reference for motion, gestures and lip-sync.
-   - **Voice note:** a 1–2 min recording is enough for an ElevenLabs *Instant* clone; the "damn realistic" *Professional* clone needs ~30+ min of clean speech (more is better).
-2. **1–2 minute voice recording**: natural reading, quiet room, phone is fine.
-3. Brand / handle name, brand colour, language(s), first platform (see §2).
-4. Approvals: Higgsfield setup quote, ElevenLabs plan, scheduler choice.
-
-Personal photos/voice go in **`personal/`** (git-ignored) — never commit them.
+Personal images/voice go in **`personal/`** (git-ignored) and are never committed.
 
 ---
 
@@ -248,8 +228,8 @@ Personal photos/voice go in **`personal/`** (git-ignored) — never commit them.
 
 1. **Owner:** decide brand name, colour, language(s), first platform.
 2. **Claude:** set up the editing studio (§5a: folders + READMEs, Whisper, test Ghost Editor, pick Remotion or HyperFrames), then build the AI-news editing template with a placeholder presenter (0 credits); deliver one sample "AI Today" video.
-3. **Owner:** send photos + voice recording (into `personal/`).
-4. **Claude:** quote exact Higgsfield costs (character training, MAGI-2 vs Wan test, 2 pilots) and ElevenLabs plan → **owner approves**.
+3. ✅ Images done. **Owner:** send voice recording (into `personal/`).
+4. **Claude:** quote exact Higgsfield costs (MAGI-2 vs Wan test — already quoted in §11, 2 pilots) and ElevenLabs plan → **owner approves**.
 5. **Claude:** create face + voice clone, make **2 pilot videos** (one "AI Today", one tool video) → owner reviews.
 6. **Owner:** sign up for scheduler, connect YouTube / Instagram / TikTok / Facebook.
 7. **Launch:** 2 videos/day; weekly review of metrics.
@@ -257,7 +237,7 @@ Personal photos/voice go in **`personal/`** (git-ignored) — never commit them.
 ### Prompt to start the new session
 ```
 Read studio/content/AI_INFLUENCER_PLAN.md, CLAUDE.md and STUDIO_PRODUCTION_BIBLE.md.
-Continue the AI clone influencer plan from §10 Next steps.
+Continue the AI clone influencer plan from §11 Status at handoff.
 Brand name: ___  Colour: ___  Language(s): ___  First platform: ___
 ```
 
@@ -272,8 +252,8 @@ Brand name: ___  Colour: ___  Language(s): ___  First platform: ___
 
 **Done**
 - Brand niche, 9 content pillars, weekly mix, tool stack, editing-studio plan (§2–§7).
-- Owner generated ~29 AI images of himself with ChatGPT; face is consistent across them.
-- **Launch images chosen: 6 closed-mouth podcast-set frames** (needed for lip-sync). They live only in the old container's git-ignored `personal/clone-photos/launch/` → **owner must re-upload them to the new session** (never commit them):
+- ✅ **Images are DONE** (~29 generated, face consistent). Do not ask the owner about photos again.
+- **Launch images chosen: 6 closed-mouth podcast-set frames** (needed for lip-sync). The owner attaches them to the new session; save them to git-ignored `personal/clone-photos/launch/` (never commit):
   1. Olive sweater + white tee, warm home studio
   2. Denim jacket + black tee, teal neon
   3. Black hoodie, purple/blue neon
@@ -291,9 +271,8 @@ Brand name: ___  Colour: ___  Language(s): ___  First platform: ___
 Proposed head-to-head test: MAGI-2 1080p + Wan 2.7 720p = **20 credits** — **awaiting owner approval**.
 
 **Waiting on the owner**
-1. Re-upload the 6 launch images.
-2. Voice: 1–2 min recording for the first test / Instant clone (≈30 min later for the ElevenLabs Professional clone).
-3. Approve the 20-credit test.
-4. Brand/handle name, brand colour, language(s), first platform (§2).
+1. Voice: 1–2 min recording for the first test / Instant clone (≈30 min later for the ElevenLabs Professional clone).
+2. Approve the 20-credit test.
+3. Brand/handle name, brand colour, language(s), first platform (§2).
 
 **Next for Claude:** upload image #4 + voice → run the two test clips → owner picks a model → set up the editing studio (§5a) and build the AI-news template → 2 pilot videos.

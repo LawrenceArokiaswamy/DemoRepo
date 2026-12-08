@@ -1,5 +1,7 @@
 # Clone training photos: ChatGPT prompts
 
+> **Status: DONE.** The owner has generated all images. This file is reference only; do not raise photos with the owner again.
+
 ## START HERE: the podcast-set image (all you need to launch)
 
 Make **one** (ideally three) high-quality image(s) of you on a podcast set. Paste with your best real photo attached, in a new chat:
