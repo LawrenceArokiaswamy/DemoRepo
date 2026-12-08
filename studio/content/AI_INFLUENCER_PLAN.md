@@ -175,6 +175,12 @@ Rule: read every skill's files before installing (skills are instructions Claude
 1. **Preview before full render** — Claude already renders still frames and low-res drafts first (PSY05 workflow); keep this as a rule.
 2. **A visual timeline the owner can tweak** (OpenChatCut / OpenFilm / HyperFrames studio): owner drags a clip instead of asking for a re-render. Test one during setup; adopt only if it works headless in this cloud environment or on the owner's computer.
 
+**Agent Reach** (github.com/Panniantong/Agent-Reach, MIT) — evaluated Dec 2026: CLI that lets an agent read X, Reddit, YouTube (subtitles/transcripts), GitHub, LinkedIn jobs, Instagram/Facebook (experimental) etc. Login channels copy the owner's browser login cookies.
+- **Verdict: not needed now.** News research uses primary sources (company blogs, arXiv, official sites) via web search/fetch — more accurate than social feeds.
+- **Maybe later, limited:** no-login channels only (YouTube transcripts, GitHub, Reddit) for trend research, run on the owner's computer.
+- **Never** connect the brand's own Instagram/TikTok/X/Facebook accounts to scraping tools (platforms ban automation; risk to the brand accounts). If a login is ever needed, use a secondary account.
+- In this cloud environment it would also need network-allowlist approval for each site.
+
 ---
 
 ## 6. Posting system
