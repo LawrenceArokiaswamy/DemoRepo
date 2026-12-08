@@ -267,3 +267,33 @@ Brand name: ___  Colour: ___  Language(s): ___  First platform: ___
 
 - **PSY05 "Why Do People Think Jews Are Rich?"** (myth-busting history short, 0 credits) — delivered for owner review at `renders/psy05_rich_myth.mp4` (+ `.srt`). Publishing package pending approval. Music credit required: "Investigations" by Kevin MacLeod (CC BY 4.0).
 - PSY03 / PSY04 renders are also awaiting owner review in `renders/`.
+
+## 11. Status at handoff (Dec 2026) — START HERE in a new session
+
+**Done**
+- Brand niche, 9 content pillars, weekly mix, tool stack, editing-studio plan (§2–§7).
+- Owner generated ~29 AI images of himself with ChatGPT; face is consistent across them.
+- **Launch images chosen: 6 closed-mouth podcast-set frames** (needed for lip-sync). They live only in the old container's git-ignored `personal/clone-photos/launch/` → **owner must re-upload them to the new session** (never commit them):
+  1. Olive sweater + white tee, warm home studio
+  2. Denim jacket + black tee, teal neon
+  3. Black hoodie, purple/blue neon
+  4. Black bomber + white tee, purple/blue neon ⭐ (AI news)
+  5. Navy blazer + white tee, neon (jobs/careers)
+  6. Black overshirt + grey tee, pink/teal hexagon panels
+- Suggested rotation: #4 news · #3 tips/tools · #5 jobs/careers.
+
+**Quotes (Higgsfield, 5 s, 9:16 — nothing spent yet)**
+| Model | Credits |
+|---|---|
+| MAGI-2 1080p (image reference + audio reference) | 12.5 |
+| Wan 2.7 720p (start image + audio reference) | 7.5 |
+| Wan 2.7 1080p | 12.5 |
+Proposed head-to-head test: MAGI-2 1080p + Wan 2.7 720p = **20 credits** — **awaiting owner approval**.
+
+**Waiting on the owner**
+1. Re-upload the 6 launch images.
+2. Voice: 1–2 min recording for the first test / Instant clone (≈30 min later for the ElevenLabs Professional clone).
+3. Approve the 20-credit test.
+4. Brand/handle name, brand colour, language(s), first platform (§2).
+
+**Next for Claude:** upload image #4 + voice → run the two test clips → owner picks a model → set up the editing studio (§5a) and build the AI-news template → 2 pilot videos.
