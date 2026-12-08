@@ -11,7 +11,18 @@
 - **Target:** 1,000,000 followers in 6 months.
 - **Cadence:** **2 videos every day** (~60/month, ~360 over 6 months), on **YouTube Shorts, Instagram Reels, TikTok and Facebook**.
 - **Why:** build an independent brand and income so the owner is not dependent on a 9–5 (layoff risk). Keep the job until the brand earns money; the system must need only minutes a day from the owner.
-- **Inspiration:** creators who publish hundreds of AI-assisted videos a month without filming (the owner named Varun Mayya and Vaibhav Sisinty). **Learn from their formats** (fast hooks, one idea per video, daily consistency) — **do not copy** their look, catchphrases or style. The brand must be clearly the owner's own.
+- **How we make it:** every video is **made with AI** — a **realistic AI clone of the owner** with a **realistic cloned voice (ElevenLabs)**, the owner's **face, motion and gestures (Higgsfield)** — and **edited end to end by Claude**. No filming, no manual editing; the owner only approves.
+
+### Inspiration creators
+Creators who publish hundreds of AI-assisted videos a month without a traditional shoot:
+
+| Creator | Instagram |
+|---|---|
+| Varun Mayya | https://www.instagram.com/thevarunmayya |
+| Vaibhav Sisinty | https://www.instagram.com/vaibhavsisinty |
+| Nivedan AI | https://www.instagram.com/nivedan.ai |
+
+We create videos with AI **just like these creators**: realistic clone, realistic voice, natural motion, high volume. **Learn from their formats** (fast hooks, one idea per video, daily consistency, volume) — **do not copy** their look, catchphrases, graphics or style. The brand must be clearly the owner's own.
 
 ### Honest expectations
 1M in 6 months is rare. Volume gives many chances, but **retention (first 3 s) and repeat viewers** decide growth. Track weekly and adjust.
