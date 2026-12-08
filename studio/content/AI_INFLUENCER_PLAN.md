@@ -203,7 +203,9 @@ Rule: read every skill's files before installing (skills are instructions Claude
 
 ## 8. Owner inputs needed
 
-1. **20 photos** of the owner (shot list):
+**Simplified start (decided Dec 2026): ONE high-quality "podcast set" image is enough to launch.** Higgsfield's Wan 2.7 (start image + your voice audio → lip-synced video) and MAGI-2 (reference image + audio) animate a single photo. Fixed set = consistent brand, cheaper, faster. Use 2–3 set images (front, 3/4 angle, close-up) for variety; keep clone clips short (5–8 s). The 20-photo set below is only needed later, for full character training (the owner in new scenes, outfits and B-roll). Prompts for the set image: `CLONE_PHOTO_PROMPTS.md`.
+
+Later (optional) — 1. **20 photos** of the owner (shot list):
    | # | Framing | Angle | Expression |
    |---|---|---|---|
    | 1–3 | Close-up (head + shoulders) | Straight to camera | Neutral · closed smile · big smile |

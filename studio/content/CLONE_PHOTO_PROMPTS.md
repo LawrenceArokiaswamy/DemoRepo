@@ -1,5 +1,24 @@
 # Clone training photos: ChatGPT prompts
 
+## START HERE: the podcast-set image (all you need to launch)
+
+Make **one** (ideally three) high-quality image(s) of you on a podcast set. Paste with your best real photo attached, in a new chat:
+
+```
+Use the person in the attached photo. Keep his identity EXACTLY the same: same face shape, eyes, eyebrows, nose, lips, teeth, ears, beard length and shape, hairline and hairstyle, skin tone, age and body build. Do not beautify, slim, smooth skin, or change age. Only that one person in the image.
+Photorealistic vertical 9:16 photo, like a frame from a professional YouTube podcast. He sits at a desk facing the camera directly, framed from mid-chest up, head in the upper third of the frame, mouth closed in a relaxed neutral expression with a slight friendly smile, eyes looking straight into the lens. He wears a plain black crew-neck T-shirt. In front of him on the desk, a black podcast microphone on a boom arm, positioned to the side so it does NOT cover his face or mouth. Background: a modern dark studio with warm wooden acoustic panels, a softly glowing shelf with a few books and a small plant, and a subtle blue accent light, softly out of focus. Lighting: soft key light from the front-left, gentle rim light on his hair and shoulders, no harsh shadows. Shot on a cinema camera, 50mm lens, sharp focus on his face, natural skin texture with pores, no text, no logos, no watermark.
+```
+
+Then make two variations in **new chats from the same real photo**, changing only the framing line:
+- **Angle:** "...framed from mid-chest up, body turned slightly (three-quarters) to his right, face and eyes toward the camera..."
+- **Close-up:** "...tight close-up from the shoulders up, face filling the upper half of the frame..."
+
+Keep the same T-shirt, set and lighting in all three. That's your brand set.
+
+---
+
+## Later (optional): 20 photos for full character training
+
 Use these to make the 20 training photos (plan §8) from one real reference photo of the owner.
 
 ## Before you start (important)
