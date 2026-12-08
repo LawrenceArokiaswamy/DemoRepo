@@ -203,7 +203,25 @@ Rule: read every skill's files before installing (skills are instructions Claude
 
 ## 8. Owner inputs needed
 
-1. **10–20 photos** of the owner: different angles and lighting, clear face, some upper-body, no sunglasses / heavy filters.
+1. **20 photos** of the owner (shot list):
+   | # | Framing | Angle | Expression |
+   |---|---|---|---|
+   | 1–3 | Close-up (head + shoulders) | Straight to camera | Neutral · closed smile · big smile |
+   | 4–5 | Close-up | 3/4 left | Neutral · smile |
+   | 6–7 | Close-up | 3/4 right | Neutral · smile |
+   | 8 | Close-up | Side profile left | Neutral |
+   | 9 | Close-up | Side profile right | Neutral |
+   | 10 | Close-up | Camera slightly above | Smile |
+   | 11 | Close-up | Camera slightly below | Neutral / confident |
+   | 12–13 | Close-up | Straight | Mid-sentence (talking) · thinking/serious |
+   | 14–16 | Waist up | Front · 3/4 left · 3/4 right | Natural, hands visible (explaining gesture) |
+   | 17 | Waist up | Front | Laughing |
+   | 18–19 | Full body | Front · 3/4 | Standing naturally |
+   | 20 | Waist up, seated at desk | Front | As if presenting ("brand shot") |
+   - **Variety:** 3–4 outfits (incl. the planned signature on-camera outfit), 3+ locations, daylight by a window + indoor + outdoor shade.
+   - **Rules:** only the owner in frame; rear camera; no filters/beauty mode/portrait blur; no sunglasses, hats or hair over the face; glasses only if worn on camera (be consistent); taken within the last few months; send as original files (not WhatsApp-compressed).
+   - **Bonus:** a 30–60 s video talking to camera (front, good light) — reference for motion, gestures and lip-sync.
+   - **Voice note:** a 1–2 min recording is enough for an ElevenLabs *Instant* clone; the "damn realistic" *Professional* clone needs ~30+ min of clean speech (more is better).
 2. **1–2 minute voice recording**: natural reading, quiet room, phone is fine.
 3. Brand / handle name, brand colour, language(s), first platform (see §2).
 4. Approvals: Higgsfield setup quote, ElevenLabs plan, scheduler choice.
