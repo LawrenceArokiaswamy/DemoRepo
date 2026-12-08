@@ -1,0 +1,7 @@
+# AI brand: personal media and video masters never committed
+personal/
+studio/ai-brand/Exports/*
+!studio/ai-brand/Exports/README.md
+*.mp4
+*.mov
+*.wav
