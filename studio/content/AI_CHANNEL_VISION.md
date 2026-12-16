@@ -27,6 +27,8 @@
 **AI tips (save-worthy, useful every day)**
 - Office productivity: email, Excel, meetings, reports, presentations
 - Career tips: resumes, interviews, LinkedIn, getting promoted, staying layoff-proof
+- AI careers: in-demand AI roles, how to switch into AI, salaries, skill roadmaps
+- AI certifications and courses: which ones are worth it (free and paid), and how to get them fast
 - AI tools: best tools for each job, free alternatives, head-to-head comparisons
 - Prompts that work: copy-paste prompt templates
 - Automation and AI agents: no-code workflows that do your work for you
@@ -68,7 +70,15 @@
 
 ## My references
 
-`References/Influencer Reels/` holds **8 reels from 3 creators** who use AI avatars and make AI content. **This is the editing standard.** Every reel you edit should match them in:
+`References/` holds **8 reels from 3 creators** who make AI content. **This is the editing standard.**
+
+| File | Creator |
+|---|---|
+| `VarunMayya_Reference1.mp4` – `VarunMayya_Reference3.mp4` | Varun Mayya |
+| `Nivethan_Reference4.mp4` – `Nivethan_Reference6.mp4` | Nivethan |
+| `Vaibhav_Reference7.mp4` – `Vaibhav_Reference8.mp4` | Vaibhav Sisinty |
+
+ Every reel you edit should match them in:
 
 - **Hooks:** instantly gripping in the first 1–3 seconds
 - **Pacing:** fast, tight cuts, no dead air
@@ -103,10 +113,9 @@ I'll approve or adjust the whiteboard. Once approved, it's the locked standard f
 
 ```
 OneDrive/Desktop/Lawrence_Personal/DailyDoseOfAI/AIVideoEditor/
-├── References/
-│   └── Influencer Reels/   ← the 8 reference reels (+ my editing guide)
-├── Raw Footage/            ← HeyGen avatar videos, pulled in automatically (one folder per video)
-└── Exports/                ← final reels, only after I approve them
+├── References/     ← the 8 reference reels (+ my editing guide)
+├── Raw Footage/    ← HeyGen avatar videos, pulled in automatically (one folder per video)
+└── Exports/        ← final reels, only after I approve them
 ```
 
 ---
