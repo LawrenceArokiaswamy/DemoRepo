@@ -147,6 +147,35 @@ Make my reels look and feel like theirs, with my own name and brand on them.
 
 ---
 
+## Editing essentials (every video)
+
+**Format: always 9:16 vertical.** Every video is made for Reels and Shorts at 1080×1920, 30 fps, MP4 (H.264 + AAC). Make sure the HeyGen avatar video is created in 9:16 too, and keep captions and key visuals inside the safe zone (clear of the platform buttons and caption area).
+
+**Tight cuts.** Cut every pause longer than about 0.1–0.2 seconds, plus filler words and dead air. The pace should feel like my references.
+
+**My face here and there, not throughout.**
+- Open on my avatar for the first 2–3 seconds (the hook) to build trust.
+- Then cut away to b-roll, screenshots, headlines, charts, product demos and motion graphics.
+- Bring my face back in short bursts (about 2–4 s) at key moments: a big reveal, a transition, the punchline and the closing line.
+- Roughly 30–40% face and 60–70% visuals. Never a long static talking head. Match how my references balance face and visuals (split-screen or picture-in-picture where they use it).
+
+**Background music: always, mood-matched and subtle.**
+- Every video gets background music that fits its mood (see how Varun Mayya uses it in my references):
+  - **Interesting / curious:** news, explainers, "did you know"
+  - **Mild / calm:** tips, tutorials, career advice
+  - **Intense / dramatic:** breakthroughs, AI politics, layoffs, the chip race, market shocks
+  - **Upbeat / inspiring:** money wins, success stories, motivation
+- **My voice always comes first.** Keep the music subtle, well under the voice (about 18–24 dB below it), with automatic ducking when I speak and a little lift in gaps and transitions. It should add emotion, never compete.
+- Music must change or build with the story (for example tension, then the reveal, then the resolve), and end cleanly.
+- Use royalty-free music only (for example the YouTube Audio Library or Pixabay Music) so videos are never muted or copyright-claimed. Build a mood-tagged library in `Music/` and reuse it.
+- Add subtle sound effects (whooshes, pops, risers, hits) on transitions and reveals.
+
+**Captions.** Bold, animated, word-by-word, high contrast and 100% accurate, in the style of my references (exact style set by the whiteboard).
+
+**Storyboard first.** Before editing each video, show me a storyboard: each line of the script with its timestamp, what's on screen (face, b-roll, screenshot or graphic), text overlays, the music mood and sound effects. I approve it, then you edit and export.
+
+---
+
 ## Step one: a style whiteboard for my approval
 
 Before making any video, study all 8 references and **create a style whiteboard**: a visual board I can review. It should show:
@@ -171,7 +200,8 @@ I'll approve or adjust the whiteboard. Once approved, it's the locked standard f
 OneDrive/Desktop/Lawrence_Personal/DailyDoseOfAI/AIVideoEditor/
 ├── References/     ← the 8 reference reels (+ my editing guide)
 ├── Raw Footage/    ← HeyGen avatar videos, pulled in automatically (one folder per video)
-└── Exports/        ← final reels, only after I approve them
+├── Exports/        ← final reels, only after I approve them
+└── Music/          ← royalty-free background music library, tagged by mood (you create this)
 ```
 
 ---
@@ -182,7 +212,7 @@ OneDrive/Desktop/Lawrence_Personal/DailyDoseOfAI/AIVideoEditor/
 2. **Script Agent:** writes the script (hook first). I approve it or tweak it.
 3. **Create in HeyGen:** the Script Agent sends the approved script to HeyGen through the connector to generate my avatar video.
 4. **Pull it in:** when it's ready, it's downloaded into `Raw Footage/<date>_<short-title>/` with the script and research notes.
-5. **Editor Agent:** edits it to the approved house style. Drafts stay in `Raw Footage/<video>/drafts/`.
+5. **Editor Agent:** shows me a storyboard first. After I approve it, edits the video to the approved house style. Drafts stay in `Raw Footage/<video>/drafts/`.
 6. **Review:** I review. The team revises until I approve.
 7. **Export:** the approved reel goes to `Exports/` (1080×1920, 30 fps, MP4) with 3 title options, a caption and 5 hashtags.
 8. **Post:** I post it. The team never posts anything.
@@ -204,9 +234,32 @@ Making money on YouTube is a core goal. Money, finance, tech and business are am
 
 ---
 
-## Tools
+## Tools: install these on my computer (first run)
 
-I'll give you my editing guide with the tools to use, and you follow it. HeyGen (connector) is the avatar engine. Higgsfield is available if a video needs extra AI visuals, but only when I ask for it.
+On the first run, check what's already installed, install anything missing, verify each tool works, and tell me what you installed. My computer runs **Windows** (my files are on OneDrive). Use `winget` where possible; if a command fails, find the official install method and fix it.
+
+| Tool | What it does | Source |
+|---|---|---|
+| **Remotion** | Edits video with code: captions, layouts, motion graphics, full reel templates | github.com/remotion-dev/remotion |
+| **HyperFrames** | Motion graphics and 3D (by HeyGen) | github.com/heygen-com/hyperframes |
+| **FFmpeg** | Cuts, joins, converts, audio mixing and loudness | github.com/FFmpeg/FFmpeg |
+| **Whisper** (whisper.cpp) | Turns my voice into word-accurate captions and finds pauses to cut | github.com/ggml-org/whisper.cpp |
+| **yt-dlp** | Downloads videos to study (references and public news clips) | github.com/yt-dlp/yt-dlp |
+
+**Setup steps:**
+1. **Prerequisites:** Git, Node.js (LTS) and Python 3:
+   `winget install Git.Git`, `winget install OpenJS.NodeJS.LTS`, `winget install Python.Python.3.12`
+2. **FFmpeg:** `winget install Gyan.FFmpeg`, then check with `ffmpeg -version`.
+3. **yt-dlp:** `winget install yt-dlp.yt-dlp`, then check with `yt-dlp --version`.
+4. **Whisper (whisper.cpp):** download the latest Windows release from the GitHub releases page, plus an English model (for example `ggml-large-v3-turbo` or `ggml-medium`). Test it on one of my reference videos. If whisper.cpp gives trouble, `pip install faster-whisper` is an acceptable fallback.
+5. **Remotion:** create a project inside `AIVideoEditor/` (for example `AIVideoEditor/editor/`) with `npx create-video@latest`, set it to 1080×1920 at 30 fps, and build my reel template there (captions, avatar and b-roll layouts, lower thirds, transitions).
+6. **HyperFrames:** clone `github.com/heygen-com/hyperframes` and follow its README to install it.
+7. **Verify:** do a quick 5-second 9:16 test render with captions and music, to prove the whole pipeline works end to end.
+
+**Other tools:**
+- **HeyGen (connector):** the avatar engine. Create videos from approved scripts and pull them into `Raw Footage/`.
+- **Higgsfield:** extra AI visuals, only when I ask for it.
+- I'll also share my editing guide; follow it on top of this.
 
 ---
 
