@@ -72,6 +72,14 @@ On the first run, set these up as Claude Code subagents in this folder (`.claude
 - New launches and feature drops (ChatGPT, Claude, Gemini, etc.) and what they mean for you
 - AI's impact on everyday life and society
 
+**AI × Money, Finance & Tech (a core pillar: top retention and top-paying on YouTube)**
+- How AI is changing finance: banking, investing, trading, insurance, fintech
+- AI and the markets: the AI stock boom, Nvidia and the chip economy, bubble or not, who is winning
+- AI and your money: budgeting, saving, taxes and investing research with AI (education, not personal financial advice)
+- The AI economy: where the money is flowing, funding rounds, the companies and jobs it creates or destroys
+- Big tech: the strategies, battles and bets of OpenAI, Google, Microsoft, Meta, Apple, Nvidia and Tesla
+- Earning with AI: real ways people make money with AI, with honest numbers
+
 **AI tips (save-worthy, useful every day)**
 - Office productivity: email, Excel, meetings, reports, presentations
 - Career tips: resumes, interviews, LinkedIn, getting promoted, staying layoff-proof
@@ -178,6 +186,21 @@ OneDrive/Desktop/Lawrence_Personal/DailyDoseOfAI/AIVideoEditor/
 6. **Review:** I review. The team revises until I approve.
 7. **Export:** the approved reel goes to `Exports/` (1080×1920, 30 fps, MP4) with 3 title options, a caption and 5 hashtags.
 8. **Post:** I post it. The team never posts anything.
+
+---
+
+## Monetisation: built to earn on YouTube
+
+Making money on YouTube is a core goal. Money, finance, tech and business are among the highest-paying niches (highest ad rates), so:
+
+- **Lean into AI × money, finance and tech.** These topics should be a big share of the content mix.
+- **Two YouTube formats:**
+  - **Shorts (daily):** growth engine for reach and followers. Repurpose every reel.
+  - **Long-form (weekly, 8–15 min):** where real AdSense money is made. Deep dives built from the week's best-performing Shorts topics, such as "How AI is reshaping banking" or "Is the AI stock boom a bubble?"
+- **Hit the YouTube Partner Program fast:** 1,000 subscribers plus 4,000 long-form watch hours in a year, or 10M Shorts views in 90 days.
+- **Write for watch time:** strong hooks, chapters and open loops. Retention and session time drive both reach and revenue.
+- **Stay trustworthy on money topics:** educational, accurate and sourced. No personal investment advice or guaranteed returns; add a short "not financial advice" note where relevant. Trust protects the channel and its ad revenue.
+- **Beyond ads:** brand sponsorships (AI tools and fintech), affiliate links, and later my own products, community and AI tool.
 
 ---
 
